@@ -1,0 +1,1 @@
+[fsw.life wiki](fsw.life/philosophy_club)
